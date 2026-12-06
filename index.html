@@ -1,13 +1,70 @@
 <!DOCTYPE html>
 <html lang="bn">
 <head>
+    <!-- Google Tag (gtag.js) - Google Analytics / Tag Manager -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-XXXXXXXXXX');
+    </script>
+
+    <!-- Speed Optimization Preloads & DNS Prefetching -->
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <title>Mr. HKT - By ᴴᴷ〆Ƭꫝϻɪϻ</title>
-    <meta name="description" content="Official website of Mr. HKT. Connect with @mrhktteam for the latest gaming updates.">
-    <meta name="keywords" content="Mr. HKT, mrhkt, Mr HKT, Free Fire UID 12264436181">
-    <meta name="author" content="Mr. HKT">
+    <!-- Primary SEO & Identity Tags -->
+    <title>Mr HKT - Official Website | Gaming Creator & Free Fire UID 12264436181</title>
+    <meta name="description" content="Official website of Mr HKT (mrhkt17.github.io). Connect with @mrhktteam for Free Fire gameplay, montages, live streams, and social updates.">
+    <meta name="keywords" content="Mr HKT, Mr. HKT, mrhkt, mrhkt17, mrhkt17.github.io, Free Fire UID 12264436181, gaming creator">
+    <meta name="author" content="Mr HKT">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="https://mrhkt17.github.io/">
+
+    <!-- Open Graph / Social Media Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Mr HKT">
+    <meta property="og:title" content="Mr HKT - Official Hub">
+    <meta property="og:description" content="Official hub of Mr HKT. Explore YouTube, TikTok, Instagram, Facebook, and Free Fire UID 12264436181.">
+    <meta property="og:url" content="https://mrhkt17.github.io/">
+
+    <!-- Structured Data (JSON-LD) for Google Search -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://mrhkt17.github.io/#website",
+          "url": "https://mrhkt17.github.io/",
+          "name": "Mr HKT",
+          "alternateName": ["Mr. HKT", "mrhkt", "mrhkt17"],
+          "description": "Official website of Mr HKT for gaming updates, videos, and social links.",
+          "inLanguage": "bn"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://mrhkt17.github.io/#person",
+          "name": "Mr HKT",
+          "url": "https://mrhkt17.github.io/",
+          "email": "mailto:bdkinghkt@gmail.com",
+          "sameAs": [
+            "https://www.facebook.com/share/17etQoazRw/",
+            "https://youtube.com/@mr-hkt?si=5o1ozZ3WF_xQBi-O",
+            "https://www.tiktok.com/@mrhkt1?_r=1&_t=ZS-96wvCAl1rTI",
+            "https://www.instagram.com/mr._hkt?igsh=YXdranJocHJuN2l2"
+          ]
+        }
+      ]
+    }
+    </script>
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     
@@ -117,7 +174,7 @@
         }
 
         /* ==========================================================================
-           ⚡ Free Fire Core Premium Loader (UPDATED: NEON LASER LINE & IMMERSIVE QUOTES)
+           ⚡ Free Fire Core Premium Loader
            ========================================================================== */
         #main-loader {
             position: fixed;
@@ -152,7 +209,6 @@
             transition: color 0.3s ease;
         }
         
-        /* Neon Laser Line Style Bar */
         .ff-bar-bg { 
             width: 100%; height: 3px; 
             background: rgba(255, 255, 255, 0.03); 
@@ -188,7 +244,6 @@
             100% { transform: rotateY(360deg); }
         }
 
-        /* Applying continuous animations */
         .fa-bolt { animation: custom-pulse 1.5s infinite ease-in-out; }
         .fa-facebook-f, .fa-facebook { animation: custom-shake 2s infinite ease-in-out; }
         .fa-youtube { animation: custom-pulse 1.8s infinite ease-in-out; }
@@ -257,7 +312,8 @@
             }
             .m-fb .m-icon { background: linear-gradient(135deg, #1877f2, #0044cc); }
             .m-yt .m-icon { background: linear-gradient(135deg, #ff0000, #990000); }
-            .m-tk .m-icon { background: linear-gradient(135deg, #00, #00f2fe); }
+            /* Fixed invalid hex color bug in TikTok gradient */
+            .m-tk .m-icon { background: linear-gradient(135deg, #111111, #00f2fe); }
             .m-ig .m-icon { background: linear-gradient(135deg, #f857a6, #ff5858); }
             .m-em .m-icon { background: linear-gradient(135deg, #ea4335, #991b1b); }
             .m-ff .m-icon { background: linear-gradient(135deg, #f59e0b, #b45309); }
@@ -408,11 +464,10 @@
 </div>
 
 <div class="mobile-layout" id="mob-scroller">
-    
     <section class="mob-section m-intro active">
         <div class="mob-card">
             <div class="profile-avatar-glow"><i class="fas fa-bolt"></i></div>
-            <h2 style="background: linear-gradient(90deg, #ff004c, #00f2fe); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Mr. HKT</h2>
+            <h2 style="background: linear-gradient(90deg, #ff004c, #00f2fe); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Mr HKT</h2>
             <p>Welcome to the official hub. Swipe down to discover active networks, streams, and player stats.</p>
             <div class="status-tag"><span class="pulse-dot-light"></span> Gaming Creator</div>
         </div>
@@ -423,8 +478,8 @@
         <div class="mob-card">
             <div class="m-icon"><i class="fab fa-facebook-f"></i></div>
             <h2>FACEBOOK</h2>
-            <p>Connect with the official Mr. HKT community, get regular post announcements, and interact with the team.</p>
-            <a href="https://www.facebook.com/share/17etQoazRw/" class="btn-action" target="_blank">FOLLOW PAGE <i class="fas fa-chevron-right"></i></a>
+            <p>Connect with the official Mr HKT community, get regular post announcements, and interact with the team.</p>
+            <a href="https://www.facebook.com/share/17etQoazRw/" class="btn-action" target="_blank" rel="noopener">FOLLOW PAGE <i class="fas fa-chevron-right"></i></a>
         </div>
         <div class="scroll-hint"><i class="fas fa-chevron-down"></i> Swipe Up</div>
     </section>
@@ -433,8 +488,8 @@
         <div class="mob-card">
             <div class="m-icon"><i class="fab fa-youtube"></i></div>
             <h2>YOUTUBE</h2>
-            <p>Watch official gameplay montages, live stream highlights, and exclusive pro tips from Mr. HKT.</p>
-            <a href="https://youtube.com/@mr-hkt?si=5o1ozZ3WF_xQBi-O" class="btn-action" target="_blank">Subscribe Channel <i class="fab fa-youtube"></i></a>
+            <p>Watch official gameplay montages, live stream highlights, and exclusive pro tips from Mr HKT.</p>
+            <a href="https://youtube.com/@mr-hkt?si=5o1ozZ3WF_xQBi-O" class="btn-action" target="_blank" rel="noopener">Subscribe Channel <i class="fab fa-youtube"></i></a>
         </div>
         <div class="scroll-hint"><i class="fas fa-chevron-down"></i> Swipe Up</div>
     </section>
@@ -444,7 +499,7 @@
             <div class="m-icon"><i class="fab fa-tiktok"></i></div>
             <h2>TIKTOK</h2>
             <p>Catch the trendiest short gaming clips, funny bugs, and epic clutch moments within 60 seconds.</p>
-            <a href="https://www.tiktok.com/@mrhkt1?_r=1&_t=ZS-96wvCAl1rTI" class="btn-action" target="_blank">Follow TikTok <i class="fab fa-tiktok"></i></a>
+            <a href="https://www.tiktok.com/@mrhkt1?_r=1&_t=ZS-96wvCAl1rTI" class="btn-action" target="_blank" rel="noopener">Follow TikTok <i class="fab fa-tiktok"></i></a>
         </div>
         <div class="scroll-hint"><i class="fas fa-chevron-down"></i> Swipe Up</div>
     </section>
@@ -454,7 +509,7 @@
             <div class="m-icon"><i class="fab fa-instagram"></i></div>
             <h2>INSTAGRAM</h2>
             <p>Get a glimpse of behind-the-scenes actions, setup tours, and daily personal updates from the creator.</p>
-            <a href="https://www.instagram.com/mr._hkt?igsh=YXdranJocHJuN2l2" class="btn-action" target="_blank">FOLLOW INSTAGRAM <i class="fab fa-instagram"></i></a>
+            <a href="https://www.instagram.com/mr._hkt?igsh=YXdranJocHJuN2l2" class="btn-action" target="_blank" rel="noopener">FOLLOW INSTAGRAM <i class="fab fa-instagram"></i></a>
         </div>
         <div class="scroll-hint"><i class="fas fa-chevron-down"></i> Swipe Up</div>
     </section>
@@ -490,7 +545,7 @@
             <h2>LATEST VIDEO</h2>
             <p style="margin-bottom: 20px;">Stream or watch the latest trending feed uploaded on the channel directly below.</p>
             <div class="video-box-frame">
-                <iframe src="https://www.youtube.com/embed?listType=playlist&list=UUsIPIFHqF79BX9Wuck9YUng&modestbranding=1&rel=0" allowfullscreen></iframe>
+                <iframe src="https://www.youtube.com/embed?listType=playlist&list=UUsIPIFHqF79BX9Wuck9YUng&modestbranding=1&rel=0" allowfullscreen loading="lazy"></iframe>
             </div>
         </div>
     </section>
@@ -499,7 +554,7 @@
 <div class="desktop-layout">
     <div class="sidebar">
         <div class="brand-logo"><i class="fas fa-bolt"></i></div>
-        <h1>Mr. HKT</h1>
+        <h1>Mr HKT</h1>
         <div class="menu-list">
             <button class="menu-item active" onclick="switchDesktopTab(0)"><i class="fas fa-compass"></i> Identity Hub</button>
             <button class="menu-item" onclick="switchDesktopTab(1)"><i class="fab fa-facebook-f"></i> Facebook</button>
@@ -516,32 +571,32 @@
         <div class="d-tab-panel active">
             <div class="d-icon" style="color: #fff;"><i class="fas fa-compass"></i></div>
             <h2 style="background: linear-gradient(90deg, #ff004c, #00f2fe); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">OFFICIAL IDENTITY</h2>
-            <p>Welcome to the main station of Mr. HKT. Click on any panel navigation from the sidebar to inspect credentials and verified platform coordinates.</p>
+            <p>Welcome to the main station of Mr HKT. Click on any panel navigation from the sidebar to inspect credentials and verified platform coordinates.</p>
             <div class="btn-action" style="max-width:240px; padding: 14px 40px; border-radius: 30px; background: linear-gradient(135deg, #ff004c, #00f2fe); font-weight: 800; border: none; color: #fff;">THANKS FOR VISIT</div>
         </div>
         <div class="d-tab-panel">
             <div class="d-icon" style="color: #1877f2;"><i class="fab fa-facebook"></i></div>
             <h2>FACEBOOK</h2>
-            <p>Connect with the official Mr. HKT community, get regular post announcements, and interact with the team.</p>
-            <a href="https://www.facebook.com/share/17etQoazRw/" class="btn-action" target="_blank">FOLLOW PAGE</a>
+            <p>Connect with the official Mr HKT community, get regular post announcements, and interact with the team.</p>
+            <a href="https://www.facebook.com/share/17etQoazRw/" class="btn-action" target="_blank" rel="noopener">FOLLOW PAGE</a>
         </div>
         <div class="d-tab-panel">
             <div class="d-icon" style="color: #ff0000;"><i class="fab fa-youtube"></i></div>
             <h2>YOUTUBE</h2>
-            <p>Watch official gameplay montages, live stream highlights, and exclusive pro tips from Mr. HKT.</p>
-            <a href="https://youtube.com/@mr-hkt?si=5o1ozZ3WF_xQBi-O" class="btn-action" target="_blank">Subscribe Channel</a>
+            <p>Watch official gameplay montages, live stream highlights, and exclusive pro tips from Mr HKT.</p>
+            <a href="https://youtube.com/@mr-hkt?si=5o1ozZ3WF_xQBi-O" class="btn-action" target="_blank" rel="noopener">Subscribe Channel</a>
         </div>
         <div class="d-tab-panel">
             <div class="d-icon" style="color: #00f2fe;"><i class="fab fa-tiktok"></i></div>
             <h2>TIKTOK</h2>
             <p>Catch the trendiest short gaming clips, funny bugs, and epic clutch moments within 60 seconds.</p>
-            <a href="https://www.tiktok.com/@mrhkt1?_r=1&_t=ZS-96wvCAl1rTI" class="btn-action" target="_blank">Follow TikTok</a>
+            <a href="https://www.tiktok.com/@mrhkt1?_r=1&_t=ZS-96wvCAl1rTI" class="btn-action" target="_blank" rel="noopener">Follow TikTok</a>
         </div>
         <div class="d-tab-panel">
             <div class="d-icon" style="color: #e1306c;"><i class="fab fa-instagram"></i></div>
             <h2>INSTAGRAM</h2>
             <p>Get a glimpse of behind-the-scenes actions, setup tours, and daily personal updates from the creator.</p>
-            <a href="https://www.instagram.com/mr._hkt?igsh=OTh0YnZ2MGk0ZGtu" class="btn-action" target="_blank">FOLLOW INSTAGRAM</a>
+            <a href="https://www.instagram.com/mr._hkt?igsh=YXdranJocHJuN2l2" class="btn-action" target="_blank" rel="noopener">FOLLOW INSTAGRAM</a>
         </div>
         <div class="d-tab-panel">
             <div class="d-icon" style="color: #ea4335;"><i class="fas fa-envelope-open-text"></i></div>
@@ -565,7 +620,7 @@
             <h2 style="font-size: 22px; margin-bottom: 15px;"> LATEST VIDEO</h2>
             <p>Stream or watch the latest trending feed uploaded on the channel directly below.</p>
             <div class="video-box-frame">
-                <iframe src="https://www.youtube.com/embed?listType=playlist&list=UUsIPIFHqF79BX9Wuck9YUng&modestbranding=1&rel=0" allowfullscreen></iframe>
+                <iframe src="https://www.youtube.com/embed?listType=playlist&list=UUsIPIFHqF79BX9Wuck9YUng&modestbranding=1&rel=0" allowfullscreen loading="lazy"></iframe>
             </div>
         </div>
     </div>
@@ -574,23 +629,26 @@
 <div id="game-toast"><i class="fas fa-check-circle"></i> UID DATA COPIED SUCCESSFUL!</div>
 
 <script>
-    // ⚙️ Core Sync Loader with Immersive Gaming Quotes & Balanced Speed
+    // ⚙️ Fixed Core Sync Loader to avoid infinite animation loop
     window.addEventListener('DOMContentLoaded', () => {
         const barFill = document.getElementById('load-bar');
         const percentText = document.getElementById('load-percentage');
         const statusText = document.getElementById('load-status');
         const loaderScreen = document.getElementById('main-loader');
         
+        if (!barFill || !percentText || !statusText || !loaderScreen) return;
+
         let count = 0;
         const interval = setInterval(() => {
-            // স্পিড অপ্টিমাইজেশন: প্রতি পদক্ষেপে ১ থেকে ৩ পর্যন্ত বাড়বে, ফলে টেক্সট পড়ার পর্যাপ্ত সময় পাওয়া যাবে
-            count += Math.floor(Math.random() * 3) + 1; 
-            if(count > 100) count = 100;
+            count += Math.floor(Math.random() * 5) + 3; 
+            if (count >= 100) {
+                count = 100;
+                clearInterval(interval);
+            }
             
             barFill.style.width = count + '%';
             percentText.innerText = count + '%';
             
-            // পার্সেন্টেজ অনুযায়ী ডাইনামিক গেমিং কোটস চেঞ্জ
             if (count <= 30) {
                 statusText.innerText = "BOOYAH MODE ACTIVATING...";
                 statusText.style.color = "#ff004c";
@@ -605,29 +663,29 @@
                 statusText.style.color = "#00ff66";
             }
             
-            if(count === 100) {
-                clearInterval(interval);
+            if (count === 100) {
                 setTimeout(() => {
                     loaderScreen.style.opacity = '0';
                     loaderScreen.style.visibility = 'hidden';
-                }, 600); // ১০০% হওয়ার পর হালকা একটু পজ নিয়ে স্মুথলি ভ্যানিশ হবে
+                }, 300);
             }
-        }, 50); // ইন্টারভাল টাইম ৫০ করা হয়েছে যাতে খুব বেশি ফাস্ট না লাগে
+        }, 25);
     });
 
-    // 📱 Mobile Section Scroll System
-    const mobScroller = document.getElementById('mob-scroller');
+    // 📱 Fixed Mobile Intersection Observer for Card Activation
     const mobSections = document.querySelectorAll('.mob-section');
+    if ('IntersectionObserver' in window && mobSections.length > 0) {
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    mobSections.forEach(sec => sec.classList.remove('active'));
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.6 });
 
-    mobScroller.addEventListener('scroll', () => {
-        let current = '';
-        mobSections.forEach(section => {
-            const top = section.offsetTop;
-            if (mobScroller.scrollTop >= (top - section.clientHeight / 2.5)) { current = section; }
-        });
-        mobSections.forEach(sec => sec.classList.remove('active'));
-        if (current) current.classList.add('active');
-    });
+        mobSections.forEach(sec => observer.observe(sec));
+    }
 
     // 🖥️ Desktop Tab System
     function switchDesktopTab(index) {
@@ -635,19 +693,39 @@
         const tabPanels = document.querySelectorAll('.d-tab-panel');
         const contentArea = document.getElementById('desktop-content-area');
         
+        if (!menuItems[index] || !tabPanels[index]) return;
+
         menuItems.forEach(item => item.classList.remove('active'));
         tabPanels.forEach(panel => panel.classList.remove('active'));
         
         menuItems[index].classList.add('active');
         tabPanels[index].classList.add('active');
         
-        contentArea.scrollTop = 0;
+        if (contentArea) contentArea.scrollTop = 0;
     }
 
-    // 📋 Clipboard API
+    // 📋 Clipboard API Safety Guard
     function copyUIDData() {
-        navigator.clipboard.writeText("12264436181");
+        if (navigator.clipboard) {
+            navigator.clipboard.writeText("12264436181").then(showToast).catch(() => fallbackCopy());
+        } else {
+            fallbackCopy();
+        }
+    }
+
+    function fallbackCopy() {
+        const tempInput = document.createElement("input");
+        tempInput.value = "12264436181";
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        document.execCommand("copy");
+        document.body.removeChild(tempInput);
+        showToast();
+    }
+
+    function showToast() {
         const toast = document.getElementById('game-toast');
+        if (!toast) return;
         toast.classList.add('show');
         setTimeout(() => { toast.classList.remove('show'); }, 2000);
     }
